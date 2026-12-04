@@ -1,0 +1,15 @@
+name: Feature request
+description: Propose an improvement to proxying, fault injection or inspection
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What development workflow needs improvement?
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What behavior would solve it?
+    validations:
+      required: true

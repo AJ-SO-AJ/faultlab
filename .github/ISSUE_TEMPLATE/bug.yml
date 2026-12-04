@@ -1,0 +1,22 @@
+name: Bug report
+description: Report unexpected FaultLab behavior
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: FaultLab version, operating system and architecture
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Include sanitized settings, fault seed and request order. Remove credentials and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true
