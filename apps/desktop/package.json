@@ -17,7 +17,7 @@
     "react-dom": "^19"
   },
   "devDependencies": {
-    "@eslint/js": "^9",
+    "@eslint/js": "^10",
     "@tauri-apps/cli": "^2",
     "@testing-library/react": "^16.3.3",
     "@types/jsdom": "^30.0.0",
